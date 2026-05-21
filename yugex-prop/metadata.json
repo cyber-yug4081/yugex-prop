@@ -1,0 +1,6 @@
+{
+  "name": "Yugex Properties",
+  "description": "A premium, ultra-modern luxury real estate website with royal deep red and matte black aesthetics, featuring cinematic transitions and high-end property listings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
